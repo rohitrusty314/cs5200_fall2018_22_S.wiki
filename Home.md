@@ -59,7 +59,13 @@
 
 ### Domain objects - Other Domain Objects Relationship
 #### Movie
+* Movie has actors
+* Movie may belong to zero or more Watchlists
+
 #### Watchlist
+* Watchlist has zero or more movies
+
 #### Actor
+* An actor belongs to at least one movie
 
 ### Potential API to Used
