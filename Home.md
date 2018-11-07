@@ -10,9 +10,9 @@
 * Actor
 
 ### Human Users
-* Admin
-* Resident
-* Critic
+* Admin - super user
+* Resident - regular registered user
+* Critic - a special user who can effectively critique a movie
 
 ### User Goals
 #### Admin
