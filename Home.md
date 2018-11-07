@@ -3,7 +3,11 @@
 Everyday we come across a number of movies that we may want to watch sometime later and hence would like to conveniently keep a track of them. Or for that matter we would even like to keep a track of movies we have already watched. There are applications such as IMDB that provide that option of adding movies to a watchlist, but this important feature gets buried and lost within myriad of other things being push on top of it. This creates a gap in user experience. Currently available movie database applications provide necessary user and/or critic reviews to assist users with what they want to watch, but doesn't put necessary focus helping users create their curated list based on their interest.
 
 ### Proposed Solution
+We propose to create this application with the problem stated above. That is focus mainly on two things,
+* provide users with information regarding a movies - which will help them filter out what they like
+* create/update/delete personal watchlists - which will elegantly keep a track of movies a user wants to watch/or has watched.
 
+This application intends to provide options such as reviews, critic reviews, etc, to help a user decide what to watch and while at the same time allowing them to add them to a watchlist which can be referred back to when they desire. 
 
 ### Domain Objects
 * Movie
