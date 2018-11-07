@@ -73,4 +73,5 @@ This application intends to provide options such as reviews, critic reviews, etc
 #### Actor
 * An actor belongs to at least one movie
 
-### Potential API to Used
+### API Usage Details
+
