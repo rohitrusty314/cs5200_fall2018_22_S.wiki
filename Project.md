@@ -75,3 +75,15 @@ This application intends to provide options such as reviews, critic reviews, etc
 
 ### API Usage Details
 
+The API which we are going to use for the project is The Movie Database(TMDb).
+On the home page we will allow the user to search for movies with any keyword like movie_name, region, language, actors. Once the user hit the search button we will make a GET /search/movie request to fetch all the movies related to this search.
+[ https://api.themoviedb.org/3/search/movie?api_key=<<api_key>>&query=terminator]( https://api.themoviedb.org/3/search/movie?api_key=<<api_key>>&query=terminator)
+
+The application will now list all the movies that are fetched by the above request. The user can then click on any of the movie and see the details of the movie. Once the user select a movie we will make a GET/movie/{movie_id} request to fetch the details of the movie.
+[https://api.themoviedb.org/3/movie/{movie_id}](https://api.themoviedb.org/3/movie/{movie_id})
+
+The user can also get the cast details by clicking on the “view cast” option after selecting the movie. We will fetch the credits by GET /movie/{movie_id}/credits.
+ 
+[https://api.themoviedb.org/3/movie/{movie_id}/credits?api_key=<<api_key>>](https://api.themoviedb.org/3/movie/{movie_id}/credits?api_key=<<api_key>>)
+
+
